@@ -1,0 +1,19 @@
+.how-it-works {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 10px;
+  max-width: 250px;
+  text-align: center;
+}

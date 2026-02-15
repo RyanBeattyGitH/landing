@@ -1,0 +1,41 @@
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&family=Raleway:wght@400;500;700&display=swap");
+
+/* Import components */
+@import url("components/banner.css");
+@import url("components/how-it-works.css");
+@import url("components/footer.css");
+@import url("components/button.css");
+
+/* General styles */
+body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+h1, h2, h3 {
+  font-family: 'Raleway', sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+@media(max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image {
+    margin-top: 20px;
+    max-width: 80%;
+  }
+
+  .features {
+    flex-direction: column;
+    align-items: center;
+  }
+}

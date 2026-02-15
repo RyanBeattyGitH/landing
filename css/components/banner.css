@@ -1,0 +1,16 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 20px;
+  background-color: #f0f4f8;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero-image {
+  max-width: 400px;
+  border-radius: 10px;
+}
